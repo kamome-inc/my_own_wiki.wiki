@@ -23,4 +23,6 @@
       * Введение в классы
    
 
+### [Заметки](https://github.com/kamome-inc/my_own_wiki/wiki/Notes)
+
 
