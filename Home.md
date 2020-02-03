@@ -20,7 +20,7 @@
       * Функциональное программирование (map, lambda, ect.)
       * [Функции, существующие в Python](https://github.com/kamome-inc/my_own_wiki/wiki/Functions-that-exist-in-Python)
    1. Классы
-      * Введение в классы
+      * [Введение в классы](https://github.com/kamome-inc/my_own_wiki/wiki/Classes-in-python)
    
 
 ### [Заметки](https://github.com/kamome-inc/my_own_wiki/wiki/Notes)
