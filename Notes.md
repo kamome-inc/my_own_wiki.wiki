@@ -10,3 +10,10 @@
 ## Теория для обработки:
 
 [использование циклов для обработки двух вложенных в массив значений](https://www.codewars.com/kata/52b7ed099cdc285c300001cd/solutions/python)
+
+    def sum_of_intervals(intervals):
+    s, top = 0, float("-inf")
+    for a,b in sorted(intervals):
+        if top < a: top    = a
+        if top < b: s, top = s+b-top, b
+    return s
