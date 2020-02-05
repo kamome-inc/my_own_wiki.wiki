@@ -6,3 +6,7 @@
 ## Просто фичи:
 
 [Сдвиг списка](https://progr.interplanety.org/python-kak-sdelat-sdvig-znacheniy-v-spiske/)
+
+## Теория для обработки:
+
+[использование циклов для обработки двух вложенных в массив значений](https://www.codewars.com/kata/52b7ed099cdc285c300001cd/solutions/python)
